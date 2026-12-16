@@ -1,0 +1,245 @@
+{
+  "name": "Site Visit (122 cfs)",
+  "sites": [
+    {
+      "site_id": "dji_20261215122622_0011_d",
+      "display_name": "Stop 1",
+      "lat": 46.85435152777778,
+      "lng": -122.35650091666666,
+      "platform": "aerial",
+      "alt": 251.38,
+      "rel_alt": 133.06
+    },
+    {
+      "site_id": "dji_20261215122915_0012_d",
+      "display_name": "BDA #1",
+      "lat": 46.85070922222222,
+      "lng": -122.36034194444444,
+      "platform": "aerial",
+      "alt": 166.17,
+      "rel_alt": 47.85
+    },
+    {
+      "site_id": "dji_20261215123118_0001_d",
+      "display_name": "Heli Jam #1",
+      "lat": 46.85179361111111,
+      "lng": -122.35929463888888,
+      "platform": "aerial",
+      "alt": 164.42,
+      "rel_alt": 46.1
+    },
+    {
+      "site_id": "dji_20261215123257_0002_d",
+      "display_name": "BDA #2 / Heli Jam #2",
+      "lat": 46.852516055555554,
+      "lng": -122.35727669444444,
+      "platform": "aerial",
+      "alt": 157.71,
+      "rel_alt": 39.39
+    },
+    {
+      "site_id": "dji_20261215123440_0003_d",
+      "display_name": "Stop 5",
+      "lat": 46.85302738888889,
+      "lng": -122.35621705555555,
+      "platform": "aerial",
+      "alt": 157.49,
+      "rel_alt": 39.16
+    },
+    {
+      "site_id": "dji_20261215123627_0004_d",
+      "display_name": "Stop 6",
+      "lat": 46.85456466666667,
+      "lng": -122.35544483333332,
+      "platform": "aerial",
+      "alt": 155.76,
+      "rel_alt": 37.44
+    },
+    {
+      "site_id": "dji_20261215123751_0005_d",
+      "display_name": "Stop 7",
+      "lat": 46.85498616666667,
+      "lng": -122.35458019444444,
+      "platform": "aerial",
+      "alt": 155.6,
+      "rel_alt": 37.28
+    },
+    {
+      "site_id": "dji_20261215123901_0006_d",
+      "display_name": "Stop 8",
+      "lat": 46.85512927777778,
+      "lng": -122.35394272222221,
+      "platform": "aerial",
+      "alt": 155.48,
+      "rel_alt": 37.16
+    },
+    {
+      "site_id": "dji_20261215124009_0007_d",
+      "display_name": "Stop 9",
+      "lat": 46.85545605555556,
+      "lng": -122.35351872222222,
+      "platform": "aerial",
+      "alt": 155.56,
+      "rel_alt": 37.24
+    },
+    {
+      "site_id": "dji_20261215124242_0008_d",
+      "display_name": "Stop 10",
+      "lat": 46.85638297222222,
+      "lng": -122.35263177777777,
+      "platform": "aerial",
+      "alt": 148.26,
+      "rel_alt": 29.93
+    },
+    {
+      "site_id": "dji_20261215124355_0009_d",
+      "display_name": "Stop 11",
+      "lat": 46.85687847222222,
+      "lng": -122.35190911111111,
+      "platform": "aerial",
+      "alt": 148.17,
+      "rel_alt": 29.85
+    },
+    {
+      "site_id": "dji_20261215124507_0010_d",
+      "display_name": "Stop 12",
+      "lat": 46.857126722222226,
+      "lng": -122.3513991111111,
+      "platform": "aerial",
+      "alt": 148.09,
+      "rel_alt": 29.77
+    },
+    {
+      "site_id": "dji_20261215124643_0011_d",
+      "display_name": "Stop 13",
+      "lat": 46.85714755555556,
+      "lng": -122.35058502777777,
+      "platform": "aerial",
+      "alt": 147.37,
+      "rel_alt": 29.04
+    },
+    {
+      "site_id": "dji_20261215125118_0001_d",
+      "display_name": "Stop 14",
+      "lat": 46.85781691666667,
+      "lng": -122.35059288888888,
+      "platform": "aerial",
+      "alt": 148.91,
+      "rel_alt": 30.63
+    },
+    {
+      "site_id": "dji_20261215125232_0002_d",
+      "display_name": "Stop 15",
+      "lat": 46.85882133333333,
+      "lng": -122.35020399999999,
+      "platform": "aerial",
+      "alt": 148.2,
+      "rel_alt": 29.91
+    },
+    {
+      "site_id": "dji_20261215125521_0003_d",
+      "display_name": "Stop 16",
+      "lat": 46.860894583333334,
+      "lng": -122.34744458333333,
+      "platform": "aerial",
+      "alt": 148.03,
+      "rel_alt": 29.75
+    },
+    {
+      "site_id": "dji_20261215125640_0004_d",
+      "display_name": "Stop 17",
+      "lat": 46.86156730555556,
+      "lng": -122.34736213888888,
+      "platform": "aerial",
+      "alt": 147.5,
+      "rel_alt": 29.22
+    },
+    {
+      "site_id": "dji_20261215125754_0005_d",
+      "display_name": "Stop 18",
+      "lat": 46.86234297222222,
+      "lng": -122.34659280555555,
+      "platform": "aerial",
+      "alt": 149.0,
+      "rel_alt": 30.71
+    },
+    {
+      "site_id": "dji_20261215125922_0006_d",
+      "display_name": "Stop 19",
+      "lat": 46.86307883333333,
+      "lng": -122.34632080555555,
+      "platform": "aerial",
+      "alt": 148.41,
+      "rel_alt": 30.12
+    },
+    {
+      "site_id": "dji_20261215130040_0007_d",
+      "display_name": "Stop 20",
+      "lat": 46.86389633333334,
+      "lng": -122.34626502777778,
+      "platform": "aerial",
+      "alt": 252.16,
+      "rel_alt": 133.88
+    },
+    {
+      "site_id": "dji_20261215130230_0008_d",
+      "display_name": "Stop 21",
+      "lat": 46.861774555555556,
+      "lng": -122.34796202777777,
+      "platform": "aerial",
+      "alt": 252.13,
+      "rel_alt": 133.84
+    },
+    {
+      "site_id": "dji_20261215130353_0009_d",
+      "display_name": "Stop 22",
+      "lat": 46.85823452777778,
+      "lng": -122.35120677777778,
+      "platform": "aerial",
+      "alt": 251.75,
+      "rel_alt": 133.47
+    }
+  ],
+  "basemap_type": "xyz_tile",
+  "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+  "overlays": [
+    {
+      "label": "Heli Jam Locations (Prelim Design)",
+      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/LowerOhop_c20260210PmtDrawings_HelicopterJams/MapServer/tile/{z}/{y}/{x}",
+      "opacity": 0.8,
+      "default_on": false,
+      "type": "tile"
+    },
+    {
+      "label": "BDA Locations (Prelim Design)",
+      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/LowerOhop_c20260210PmtDrawings_BDAlocations/MapServer/tile/{z}/{y}/{x}",
+      "opacity": 0.8,
+      "default_on": false,
+      "type": "tile"
+    },
+    {
+      "label": "Ortho (10/01/2026, ~7cfs)",
+      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/LowerOhop_20261001_7cfs_ortho/MapServer/tile/{z}/{y}/{x}",
+      "opacity": 1.0,
+      "default_on": true,
+      "type": "tile"
+    },
+    {
+      "label": "Ortho (5/28/2025)",
+      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/LowerOhop_20250528_14cfs_ortho/MapServer/tile/{z}/{y}/{x}",
+      "opacity": 1.0,
+      "default_on": false,
+      "type": "tile"
+    },
+    {
+      "label": "Ortho (~9/2015)",
+      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/LowerOhop_20151101_EntrixDeliverable/MapServer/tile/{z}/{y}/{x}",
+      "opacity": 1.0,
+      "default_on": true,
+      "type": "tile"
+    }
+  ],
+  "forward_label": "",
+  "backward_label": "",
+  "field_visit_date": "2026-12-15"
+}
