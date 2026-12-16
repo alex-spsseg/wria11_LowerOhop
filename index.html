@@ -1366,11 +1366,7 @@
 </head>
 <body>
 
-<<<<<<< Updated upstream
-  <div id="build-timestamp">Built 2026-11-23 15:05:27</div>
-=======
-  <div id="build-timestamp">Built 2026-12-15 17:38:15</div>
->>>>>>> Stashed changes
+  <div id="build-timestamp">Built 2026-12-15 17:42:05</div>
 
   <div id="status-banner"></div>
 
@@ -4494,8 +4490,6 @@
             };
             drawClipped(cL, rectL, clipL);
             if (cR) drawClipped(cR, rectR, clipR);
-<<<<<<< Updated upstream
-=======
             // Photo overlays that are switched on go into the picture too, drawn at the export size.
             var paintOverlay = function (side, v, rect, clip) {
               if (!clip) return;
@@ -4511,7 +4505,6 @@
             };
             paintOverlay('L', viewerL, rectL, clipL);
             if (cR) paintOverlay('R', viewerR, rectR, clipR);
->>>>>>> Stashed changes
             var name = buildFileName();
             // The pixels are copied into oc, so the viewer can go back to its normal size right away.
             restore();
@@ -7900,14 +7893,11 @@
         });
         if (Object.keys(overlayLayers).length) {
           insetLayersControl = L.control.layers(null, overlayLayers, { collapsed: true }).addTo(siteMap);
-<<<<<<< Updated upstream
-=======
           // The 360 overlay layers can be linked to these by name, so one checkbox drives both views.
           window.mapOverlayRegistry = overlayLayers;
           siteMap.on('overlayadd', function (e) { try { PanoOverlay.mapToggled(e.name, true); } catch (x) { /* overlay engine not ready */ } });
           siteMap.on('overlayremove', function (e) { try { PanoOverlay.mapToggled(e.name, false); } catch (x) { /* overlay engine not ready */ } });
           try { PanoOverlay.syncFromMap(); } catch (x) { /* overlay engine not ready */ }
->>>>>>> Stashed changes
         }
       }
       try { addTerrainLayersToInset(); } catch (e) { console.error('Terrain layers', e); }
