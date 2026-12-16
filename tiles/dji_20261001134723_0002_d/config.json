@@ -59,5 +59,6 @@
   "heading_confirmed": true,
   "alt_checked": true,
   "alt": 143.06,
-  "rel_alt": 24.85
+  "rel_alt": 24.85,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11/lowerohop/tiles/dji_20261001134723_0002_d/"
 }

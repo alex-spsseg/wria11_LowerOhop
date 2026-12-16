@@ -86,5 +86,6 @@
   ],
   "heading_confirmed": true,
   "alt_checked": true,
-  "alt": 118.03
+  "alt": 118.03,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11/lowerohop/tiles/img_20261001_143553_00_032/"
 }

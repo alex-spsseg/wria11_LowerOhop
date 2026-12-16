@@ -82,5 +82,6 @@
   "platform": "aerial",
   "alt_checked": true,
   "alt": 151.93,
-  "rel_alt": 30.87
+  "rel_alt": 30.87,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11/lowerohop/tiles/dji_20261001132002_0003_d/"
 }

@@ -105,5 +105,6 @@
   "alt_checked": true,
   "alt": 255.01,
   "rel_alt": 136.81,
-  "overview": true
+  "overview": true,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11/lowerohop/tiles/dji_20261001135430_0020_d/"
 }
