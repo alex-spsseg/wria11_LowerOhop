@@ -9,3 +9,4 @@ Live site: [All tours](https://alex-spsseg.github.io/wria11_LowerOhop/tours.html
 ## Tours
 
 - [Site Visit (122 cfs)](https://alex-spsseg.github.io/wria11_LowerOhop/index.html?tour=20261215) (visited 2026-12-15, 22 stops)
+- [BDA As-Built (7.92 cfs)](https://alex-spsseg.github.io/wria11_LowerOhop/index.html?tour=20261001) (visited 2026-10-01, 33 stops)
