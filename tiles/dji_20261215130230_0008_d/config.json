@@ -1,8 +1,8 @@
 {
   "mode": "single",
   "format": "raw",
-  "yaw_1": 0.0,
-  "pitch_1": 0.0,
+  "yaw_1": -0.17062684440165657,
+  "pitch_1": 0.5480824306137215,
   "yaw_2": 0.0,
   "pitch_2": 0.0,
   "lat": 46.861774555555556,
@@ -10,7 +10,85 @@
   "label_1": "DJI_20261215130230_0008_D (2026/12/15)",
   "label_2": "",
   "autorotate": false,
-  "hotspots_1": [],
+  "hotspots_1": [
+    {
+      "yaw": 4.653145991576875,
+      "pitch": 1.1164705068199998,
+      "title": "Heli Jam #10 \u00b7 168 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125640_0004_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 5.3738023346243216,
+      "pitch": 0.7789017264806993,
+      "title": "Heli Jam #9 \u00b7 346 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125521_0003_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 3.639635668537165,
+      "pitch": 0.7026350974382685,
+      "title": "Heli Jam #11 \u00b7 400 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125754_0005_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 3.324988873602588,
+      "pitch": 0.496776289777418,
+      "title": "BDA #8 \u00b7 628 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125922_0006_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 6.234919976354791,
+      "pitch": 0.2738418349674849,
+      "title": "Heli Jam #8 \u00b7 1214 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125232_0002_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 6.125913220262259,
+      "pitch": 0.18761818551894066,
+      "title": "BDA #7 \u00b7 1810 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215124643_0011_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 0.06094879834868721,
+      "pitch": 0.10600614447091679,
+      "title": "BDA #5 \u00b7 2976 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215123751_0005_d",
+      "link_icon": "aerial"
+    }
+  ],
   "hotspots_2": [],
   "levels_1": [],
   "levels_2": [],
@@ -21,9 +99,10 @@
   "mobile_2": 0,
   "heading_offset": 210.2,
   "overlays": [],
-  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11/lowerohop/tiles/dji_20261215130230_0008_d/",
+  "assets_base": "https://photos.spsseg.xyz/wria11/lowerohop/tiles/dji_20261215130230_0008_d/",
   "platform": "aerial",
   "alt_checked": true,
   "alt": 252.13,
-  "rel_alt": 133.84
+  "rel_alt": 133.84,
+  "overview": true
 }

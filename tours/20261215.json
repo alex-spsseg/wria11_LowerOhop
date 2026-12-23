@@ -1,14 +1,35 @@
 {
-  "name": "Site Visit (122 cfs)",
+  "name": "Site Visit (122cfs)",
   "sites": [
     {
+      "site_id": "dji_20261215130353_0009_d",
+      "display_name": "Overview: Middle of Site",
+      "lat": 46.85823452777778,
+      "lng": -122.35120677777778,
+      "platform": "aerial",
+      "overview": true,
+      "alt": 251.75,
+      "rel_alt": 133.47
+    },
+    {
       "site_id": "dji_20261215122622_0011_d",
-      "display_name": "Stop 1",
+      "display_name": "Overview: Bottom of Site",
       "lat": 46.85435152777778,
       "lng": -122.35650091666666,
       "platform": "aerial",
+      "overview": true,
       "alt": 251.38,
       "rel_alt": 133.06
+    },
+    {
+      "site_id": "dji_20261215130230_0008_d",
+      "display_name": "Overview: Top of Site",
+      "lat": 46.861774555555556,
+      "lng": -122.34796202777777,
+      "platform": "aerial",
+      "overview": true,
+      "alt": 252.13,
+      "rel_alt": 133.84
     },
     {
       "site_id": "dji_20261215122915_0012_d",
@@ -39,7 +60,7 @@
     },
     {
       "site_id": "dji_20261215123440_0003_d",
-      "display_name": "Stop 5",
+      "display_name": "BDA #3 / BDA #4",
       "lat": 46.85302738888889,
       "lng": -122.35621705555555,
       "platform": "aerial",
@@ -48,7 +69,7 @@
     },
     {
       "site_id": "dji_20261215123627_0004_d",
-      "display_name": "Stop 6",
+      "display_name": "Heli Jam #3",
       "lat": 46.85456466666667,
       "lng": -122.35544483333332,
       "platform": "aerial",
@@ -57,7 +78,7 @@
     },
     {
       "site_id": "dji_20261215123751_0005_d",
-      "display_name": "Stop 7",
+      "display_name": "BDA #5",
       "lat": 46.85498616666667,
       "lng": -122.35458019444444,
       "platform": "aerial",
@@ -66,7 +87,7 @@
     },
     {
       "site_id": "dji_20261215123901_0006_d",
-      "display_name": "Stop 8",
+      "display_name": "Heli Jam #4",
       "lat": 46.85512927777778,
       "lng": -122.35394272222221,
       "platform": "aerial",
@@ -75,7 +96,7 @@
     },
     {
       "site_id": "dji_20261215124009_0007_d",
-      "display_name": "Stop 9",
+      "display_name": "Natural Beaver Dam",
       "lat": 46.85545605555556,
       "lng": -122.35351872222222,
       "platform": "aerial",
@@ -84,7 +105,7 @@
     },
     {
       "site_id": "dji_20261215124242_0008_d",
-      "display_name": "Stop 10",
+      "display_name": "BDA #6",
       "lat": 46.85638297222222,
       "lng": -122.35263177777777,
       "platform": "aerial",
@@ -93,7 +114,7 @@
     },
     {
       "site_id": "dji_20261215124355_0009_d",
-      "display_name": "Stop 11",
+      "display_name": "Heli Jam #5",
       "lat": 46.85687847222222,
       "lng": -122.35190911111111,
       "platform": "aerial",
@@ -102,7 +123,7 @@
     },
     {
       "site_id": "dji_20261215124507_0010_d",
-      "display_name": "Stop 12",
+      "display_name": "Heli Jam #6",
       "lat": 46.857126722222226,
       "lng": -122.3513991111111,
       "platform": "aerial",
@@ -111,7 +132,7 @@
     },
     {
       "site_id": "dji_20261215124643_0011_d",
-      "display_name": "Stop 13",
+      "display_name": "BDA #7",
       "lat": 46.85714755555556,
       "lng": -122.35058502777777,
       "platform": "aerial",
@@ -120,7 +141,7 @@
     },
     {
       "site_id": "dji_20261215125118_0001_d",
-      "display_name": "Stop 14",
+      "display_name": "Heli Jam #7",
       "lat": 46.85781691666667,
       "lng": -122.35059288888888,
       "platform": "aerial",
@@ -129,7 +150,7 @@
     },
     {
       "site_id": "dji_20261215125232_0002_d",
-      "display_name": "Stop 15",
+      "display_name": "Heli Jam #8",
       "lat": 46.85882133333333,
       "lng": -122.35020399999999,
       "platform": "aerial",
@@ -138,7 +159,7 @@
     },
     {
       "site_id": "dji_20261215125521_0003_d",
-      "display_name": "Stop 16",
+      "display_name": "Heli Jam #9",
       "lat": 46.860894583333334,
       "lng": -122.34744458333333,
       "platform": "aerial",
@@ -147,7 +168,7 @@
     },
     {
       "site_id": "dji_20261215125640_0004_d",
-      "display_name": "Stop 17",
+      "display_name": "Heli Jam #10",
       "lat": 46.86156730555556,
       "lng": -122.34736213888888,
       "platform": "aerial",
@@ -156,7 +177,7 @@
     },
     {
       "site_id": "dji_20261215125754_0005_d",
-      "display_name": "Stop 18",
+      "display_name": "Heli Jam #11",
       "lat": 46.86234297222222,
       "lng": -122.34659280555555,
       "platform": "aerial",
@@ -165,7 +186,7 @@
     },
     {
       "site_id": "dji_20261215125922_0006_d",
-      "display_name": "Stop 19",
+      "display_name": "BDA #8",
       "lat": 46.86307883333333,
       "lng": -122.34632080555555,
       "platform": "aerial",
@@ -174,30 +195,13 @@
     },
     {
       "site_id": "dji_20261215130040_0007_d",
-      "display_name": "Stop 20",
+      "display_name": "Overview: SR7 Bridge",
       "lat": 46.86389633333334,
       "lng": -122.34626502777778,
       "platform": "aerial",
+      "overview": true,
       "alt": 252.16,
       "rel_alt": 133.88
-    },
-    {
-      "site_id": "dji_20261215130230_0008_d",
-      "display_name": "Stop 21",
-      "lat": 46.861774555555556,
-      "lng": -122.34796202777777,
-      "platform": "aerial",
-      "alt": 252.13,
-      "rel_alt": 133.84
-    },
-    {
-      "site_id": "dji_20261215130353_0009_d",
-      "display_name": "Stop 22",
-      "lat": 46.85823452777778,
-      "lng": -122.35120677777778,
-      "platform": "aerial",
-      "alt": 251.75,
-      "rel_alt": 133.47
     }
   ],
   "basemap_type": "xyz_tile",
@@ -218,11 +222,28 @@
       "type": "tile"
     },
     {
-      "label": "Ortho (10/01/2026, ~7cfs)",
-      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/LowerOhop_20261001_7cfs_ortho/MapServer/tile/{z}/{y}/{x}",
+      "label": "Ortho (12/15/2026, 122cfs)",
+      "url": "https://data.spsseg.xyz/wria11/lower_ohop/lowerohop_20261215_122cfs_ortho_2026_12_15/tiles/{z}/{x}/{y}.webp",
       "opacity": 1.0,
       "default_on": true,
-      "type": "tile"
+      "type": "tile",
+      "max_zoom": 21
+    },
+    {
+      "label": "Ortho (10/01/2026, ~7cfs)",
+      "url": "https://data.spsseg.xyz/wria11/lower_ohop/lower_ohop_ortho_2026_10_01_2026_10_01/tiles/{z}/{x}/{y}.webp",
+      "opacity": 1.0,
+      "default_on": false,
+      "type": "tile",
+      "max_zoom": 21
+    },
+    {
+      "label": "Ortho (12/13/2026, ~425cfs)",
+      "url": "https://data.spsseg.xyz/wria11/lower_ohop/lowerohop_20251213_425cfs_ortho_2025_12_13/tiles/{z}/{x}/{y}.webp",
+      "opacity": 1.0,
+      "default_on": false,
+      "type": "tile",
+      "max_zoom": 21
     },
     {
       "label": "Ortho (5/28/2025)",

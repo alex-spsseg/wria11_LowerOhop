@@ -1,8 +1,8 @@
 {
   "mode": "single",
   "format": "raw",
-  "yaw_1": 0.0,
-  "pitch_1": 0.0,
+  "yaw_1": -0.11925517202915616,
+  "pitch_1": 0.5969260535564427,
   "yaw_2": 0.0,
   "pitch_2": 0.0,
   "lat": 46.86389633333334,
@@ -10,7 +10,52 @@
   "label_1": "DJI_20261215130040_0007_D (2026/12/15)",
   "label_2": "",
   "autorotate": false,
-  "hotspots_1": [],
+  "hotspots_1": [
+    {
+      "yaw": 2.5564013216654664,
+      "pitch": 0.8507695186508801,
+      "title": "BDA #8 \u00b7 299 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125922_0006_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 2.653074851527834,
+      "pitch": 0.533869050408647,
+      "title": "Heli Jam #11 \u00b7 573 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125754_0005_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 2.821384835938017,
+      "pitch": 0.36722098701602185,
+      "title": "Heli Jam #10 \u00b7 893 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125640_0004_d",
+      "link_icon": "aerial"
+    },
+    {
+      "yaw": 2.9977185300984863,
+      "pitch": 0.161313427644346,
+      "title": "Heli Jam #8 \u00b7 2096 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215125232_0002_d",
+      "link_icon": "aerial"
+    }
+  ],
   "hotspots_2": [],
   "levels_1": [],
   "levels_2": [],
@@ -21,9 +66,10 @@
   "mobile_2": 0,
   "heading_offset": 36.2,
   "overlays": [],
-  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11/lowerohop/tiles/dji_20261215130040_0007_d/",
+  "assets_base": "https://photos.spsseg.xyz/wria11/lowerohop/tiles/dji_20261215130040_0007_d/",
   "platform": "aerial",
   "alt_checked": true,
   "alt": 252.16,
-  "rel_alt": 133.88
+  "rel_alt": 133.88,
+  "overview": true
 }
