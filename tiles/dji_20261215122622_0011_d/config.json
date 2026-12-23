@@ -87,6 +87,39 @@
       "pin_style": "label_hover",
       "target": "dji_20261215125232_0002_d",
       "link_icon": "aerial"
+    },
+    {
+      "yaw": 4.04729361625058,
+      "pitch": -0.0006267779411406978,
+      "title": "Overview: Middle of Site \u00b7 1937 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215130353_0009_d",
+      "link_icon": "overview"
+    },
+    {
+      "yaw": 3.9633898127157,
+      "pitch": -0.0007141779542551248,
+      "title": "Overview: Top of Site \u00b7 3445 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215130230_0008_d",
+      "link_icon": "overview"
+    },
+    {
+      "yaw": 3.929591579141813,
+      "pitch": -0.0005926547464349177,
+      "title": "Overview: SR7 Bridge \u00b7 4318 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215130040_0007_d",
+      "link_icon": "overview"
     }
   ],
   "hotspots_2": [],

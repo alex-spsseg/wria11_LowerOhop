@@ -54,6 +54,39 @@
       "pin_style": "label_hover",
       "target": "dji_20261215125232_0002_d",
       "link_icon": "aerial"
+    },
+    {
+      "yaw": 3.0102248722331635,
+      "pitch": 0.00011156350589621511,
+      "title": "Overview: Top of Site \u00b7 882 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215130230_0008_d",
+      "link_icon": "overview"
+    },
+    {
+      "yaw": 3.047885175688328,
+      "pitch": 0.000559222926614657,
+      "title": "Overview: Middle of Site \u00b7 2405 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215130353_0009_d",
+      "link_icon": "overview"
+    },
+    {
+      "yaw": 3.142578442838256,
+      "pitch": 0.0005926547464349177,
+      "title": "Overview: Bottom of Site \u00b7 4318 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "dji_20261215122622_0011_d",
+      "link_icon": "overview"
     }
   ],
   "hotspots_2": [],
